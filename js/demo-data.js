@@ -7,7 +7,7 @@ const D = {
    "name_ru": "Верхняя одежда",
    "sort": 0,
    "visible": true,
-   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108"
+   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108\nXXL | 52 | 104 | 84 | 112\nXXXL | 54 | 108 | 88 | 116"
   },
   {
    "id": 2,
@@ -15,7 +15,7 @@ const D = {
    "name_ru": "Платья",
    "sort": 1,
    "visible": true,
-   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108"
+   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108\nXXL | 52 | 104 | 84 | 112\nXXXL | 54 | 108 | 88 | 116"
   },
   {
    "id": 3,
@@ -23,7 +23,7 @@ const D = {
    "name_ru": "Двойки",
    "sort": 2,
    "visible": true,
-   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108"
+   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108\nXXL | 52 | 104 | 84 | 112\nXXXL | 54 | 108 | 88 | 116"
   },
   {
    "id": 4,
@@ -31,7 +31,7 @@ const D = {
    "name_ru": "Жакеты и жилеты",
    "sort": 3,
    "visible": true,
-   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108"
+   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108\nXXL | 52 | 104 | 84 | 112\nXXXL | 54 | 108 | 88 | 116"
   },
   {
    "id": 5,
@@ -39,7 +39,7 @@ const D = {
    "name_ru": "Блузки и свитеры",
    "sort": 4,
    "visible": true,
-   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108"
+   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108\nXXL | 52 | 104 | 84 | 112\nXXXL | 54 | 108 | 88 | 116"
   },
   {
    "id": 6,
@@ -47,7 +47,7 @@ const D = {
    "name_ru": "Юбки и джинсы",
    "sort": 5,
    "visible": true,
-   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108"
+   "size_chart": "O‘lcham / Размер | RU | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Son, sm / Бёдра, см\nXS | 42 | 84 | 64 | 92\nS | 44 | 88 | 68 | 96\nM | 46 | 92 | 72 | 100\nL | 48 | 96 | 76 | 104\nXL | 50 | 100 | 80 | 108\nXXL | 52 | 104 | 84 | 112\nXXXL | 54 | 108 | 88 | 116"
   },
   {
    "id": 7,
@@ -99,8 +99,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#42444c|S": 8,
-    "#42444c|M": 3
+    "#42444c|S": 2,
+    "#42444c|M": 5
    },
    "in_stock": true,
    "visible": true,
@@ -144,8 +144,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#19191c|M": 6,
-    "#19191c|L": 5
+    "#19191c|M": 1,
+    "#19191c|L": 4
    },
    "in_stock": true,
    "visible": true,
@@ -190,9 +190,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#efe6d8|S": 6,
-    "#efe6d8|M": 0,
-    "#efe6d8|L": 8
+    "#efe6d8|S": 0,
+    "#efe6d8|M": 8,
+    "#efe6d8|L": 2
    },
    "in_stock": true,
    "visible": true,
@@ -245,11 +245,11 @@ const D = {
    "track_stock": true,
    "stock": {
     "#c43833|S": 3,
-    "#c43833|M": 8,
-    "#c43833|L": 7,
+    "#c43833|M": 1,
+    "#c43833|L": 0,
     "#19191c|S": 0,
-    "#19191c|M": 5,
-    "#19191c|L": 4
+    "#19191c|M": 6,
+    "#19191c|L": 2
    },
    "in_stock": true,
    "visible": true,
@@ -261,13 +261,16 @@ const D = {
    "category_id": 1,
    "name_uz": "Mo‘ynali shuba",
    "name_ru": "Пушистая шуба",
-   "desc_uz": "Bitta o‘lcham: S dan XL gacha.",
-   "desc_ru": "Один размер: от S до XL.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 900000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L",
+    "XL"
    ],
    "colors": [
     {
@@ -292,7 +295,10 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#432a22|One size": 5
+    "#432a22|S": 6,
+    "#432a22|M": 2,
+    "#432a22|L": 0,
+    "#432a22|XL": 8
    },
    "in_stock": true,
    "visible": true,
@@ -304,13 +310,17 @@ const D = {
    "category_id": 1,
    "name_uz": "Keng parka",
    "name_ru": "Свободная парка",
-   "desc_uz": "Bitta o‘lcham: S dan XXL gacha. Old tomonida cho‘ntaklari bor.",
-   "desc_ru": "Один размер: от S до XXL. Накладные карманы.",
+   "desc_uz": "Old tomonida cho‘ntaklari bor.",
+   "desc_ru": "Накладные карманы.",
    "price": 800000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ],
    "colors": [
     {
@@ -329,10 +339,14 @@ const D = {
     "%BASE%photos/17989_0.jpg"
    ],
    "is_new": true,
-   "fit": "",
+   "fit": "large",
    "track_stock": true,
    "stock": {
-    "#19191c|One size": 5
+    "#19191c|S": 5,
+    "#19191c|M": 1,
+    "#19191c|L": 7,
+    "#19191c|XL": 0,
+    "#19191c|XXL": 3
    },
    "in_stock": true,
    "visible": true,
@@ -373,8 +387,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#19191c|S": 8,
-    "#19191c|M": 4
+    "#19191c|S": 4,
+    "#19191c|M": 1
    },
    "in_stock": true,
    "visible": true,
@@ -414,9 +428,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#624032|S": 3,
-    "#624032|M": 8,
-    "#624032|L": 7
+    "#624032|S": 8,
+    "#624032|M": 2,
+    "#624032|L": 5
    },
    "in_stock": true,
    "visible": true,
@@ -457,8 +471,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#19191c|S": 4,
-    "#19191c|M": 8
+    "#19191c|S": 0,
+    "#19191c|M": 3
    },
    "in_stock": true,
    "visible": true,
@@ -470,13 +484,17 @@ const D = {
    "category_id": 1,
    "name_uz": "Keng trench",
    "name_ru": "Свободный тренч",
-   "desc_uz": "Bitta o‘lcham: S dan XXL gacha.",
-   "desc_ru": "Один размер: от S до XXL.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 1200000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ],
    "colors": [
     {
@@ -501,10 +519,14 @@ const D = {
     "%BASE%photos/17908_0.jpg"
    ],
    "is_new": false,
-   "fit": "",
+   "fit": "large",
    "track_stock": true,
    "stock": {
-    "#d3b699|One size": 5
+    "#d3b699|S": 2,
+    "#d3b699|M": 0,
+    "#d3b699|L": 8,
+    "#d3b699|XL": 2,
+    "#d3b699|XXL": 5
    },
    "in_stock": true,
    "visible": true,
@@ -516,13 +538,17 @@ const D = {
    "category_id": 1,
    "name_uz": "Qizil trench",
    "name_ru": "Красный тренч",
-   "desc_uz": "Bitta o‘lcham, XXL gacha to‘g‘ri keladi.",
-   "desc_ru": "Один размер, подходит до XXL.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 1200000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ],
    "colors": [
     {
@@ -547,7 +573,11 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#c43833|One size": 5
+    "#c43833|S": 1,
+    "#c43833|M": 7,
+    "#c43833|L": 0,
+    "#c43833|XL": 3,
+    "#c43833|XXL": 4
    },
    "in_stock": true,
    "visible": true,
@@ -559,13 +589,17 @@ const D = {
    "category_id": 1,
    "name_uz": "Kamarli uzun trench",
    "name_ru": "Тренч в пол с поясом",
-   "desc_uz": "Bitta o‘lcham, XXL gacha to‘g‘ri keladi.",
-   "desc_ru": "Один размер, подходит до XXL.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 950000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ],
    "colors": [
     {
@@ -587,7 +621,11 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#bc7738|One size": 5
+    "#bc7738|S": 1,
+    "#bc7738|M": 6,
+    "#bc7738|L": 2,
+    "#bc7738|XL": 0,
+    "#bc7738|XXL": 8
    },
    "in_stock": true,
    "visible": true,
@@ -605,7 +643,9 @@ const D = {
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L"
    ],
    "colors": [
     {
@@ -627,7 +667,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#432a22|One size": 5
+    "#432a22|S": 2,
+    "#432a22|M": 5,
+    "#432a22|L": 1
    },
    "in_stock": true,
    "visible": true,
@@ -673,10 +715,10 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#19191c|S": 8,
+    "#19191c|S": 3,
     "#19191c|M": 4,
-    "#19191c|L": 3,
-    "#19191c|XL": 1
+    "#19191c|L": 1,
+    "#19191c|XL": 6
    },
    "in_stock": true,
    "visible": true,
@@ -719,9 +761,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#202c49|S": 1,
-    "#202c49|M": 6,
-    "#202c49|L": 5,
+    "#202c49|S": 0,
+    "#202c49|M": 8,
+    "#202c49|L": 2,
     "#202c49|XL": 5
    },
    "in_stock": true,
@@ -734,13 +776,17 @@ const D = {
    "category_id": 4,
    "name_uz": "Yo‘l-yo‘l keng jaket",
    "name_ru": "Свободный жакет в полоску",
-   "desc_uz": "Bitta o‘lcham: S dan XXL gacha.",
-   "desc_ru": "Один размер: от S до XXL.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 550000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ],
    "colors": [
     {
@@ -768,7 +814,11 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#a08274|One size": 5
+    "#a08274|S": 7,
+    "#a08274|M": 0,
+    "#a08274|L": 3,
+    "#a08274|XL": 4,
+    "#a08274|XXL": 1
    },
    "in_stock": true,
    "visible": true,
@@ -780,13 +830,16 @@ const D = {
    "category_id": 4,
    "name_uz": "Keng ko‘k jaket",
    "name_ru": "Свободный синий жакет",
-   "desc_uz": "Bitta o‘lcham: S dan XL gacha.",
-   "desc_ru": "Один размер: от S до XL.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 550000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L",
+    "XL"
    ],
    "colors": [
     {
@@ -808,7 +861,10 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#202c49|One size": 5
+    "#202c49|S": 6,
+    "#202c49|M": 2,
+    "#202c49|L": 0,
+    "#202c49|XL": 8
    },
    "in_stock": true,
    "visible": true,
@@ -820,13 +876,15 @@ const D = {
    "category_id": 4,
    "name_uz": "Baland yoqali nimcha",
    "name_ru": "Жилетка с высоким воротом",
-   "desc_uz": "Bitta o‘lcham: S dan L gacha.",
-   "desc_ru": "Один размер: от S до L.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 450000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L"
    ],
    "colors": [
     {
@@ -848,7 +906,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#42444c|One size": 5
+    "#42444c|S": 5,
+    "#42444c|M": 1,
+    "#42444c|L": 7
    },
    "in_stock": true,
    "visible": true,
@@ -860,13 +920,15 @@ const D = {
    "category_id": 3,
    "name_uz": "Kamarli to‘plam: kofta va shim",
    "name_ru": "Двойка с поясом: кофта и брюки",
-   "desc_uz": "Bitta o‘lcham: S dan L gacha.",
-   "desc_ru": "Один размер: от S до L.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 580000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L"
    ],
    "colors": [
     {
@@ -888,7 +950,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#432a22|One size": 5
+    "#432a22|S": 4,
+    "#432a22|M": 1,
+    "#432a22|L": 6
    },
    "in_stock": true,
    "visible": true,
@@ -972,9 +1036,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#432a22|S": 4,
-    "#432a22|M": 8,
-    "#432a22|L": 8
+    "#432a22|S": 0,
+    "#432a22|M": 3,
+    "#432a22|L": 4
    },
    "in_stock": true,
    "visible": true,
@@ -1016,8 +1080,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#e3a9b4|S": 5,
-    "#e3a9b4|M": 8,
+    "#e3a9b4|S": 2,
+    "#e3a9b4|M": 0,
     "#e3a9b4|L": 8
    },
    "in_stock": true,
@@ -1071,8 +1135,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#f6f5ed|M": 5,
-    "#90badf|M": 5
+    "#f6f5ed|M": 1,
+    "#90badf|M": 7
    },
    "in_stock": true,
    "visible": true,
@@ -1090,7 +1154,9 @@ const D = {
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L"
    ],
    "colors": [
     {
@@ -1115,7 +1181,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#e3a9b4|One size": 5
+    "#e3a9b4|S": 1,
+    "#e3a9b4|M": 6,
+    "#e3a9b4|L": 2
    },
    "in_stock": true,
    "visible": true,
@@ -1167,12 +1235,12 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#f6f5ed|S": 8,
-    "#f6f5ed|M": 2,
+    "#f6f5ed|S": 2,
+    "#f6f5ed|M": 5,
     "#f6f5ed|L": 1,
-    "#e5c14c|S": 8,
-    "#e5c14c|M": 2,
-    "#e5c14c|L": 1
+    "#e5c14c|S": 7,
+    "#e5c14c|M": 0,
+    "#e5c14c|L": 3
    },
    "in_stock": true,
    "visible": true,
@@ -1184,13 +1252,15 @@ const D = {
    "category_id": 2,
    "name_uz": "Etagi burmali trikotaj ko‘ylak",
    "name_ru": "Платье в рубчик с воланом",
-   "desc_uz": "Bitta o‘lcham: S dan L gacha. Yengsiz.",
-   "desc_ru": "Один размер: от S до L. Без рукавов.",
+   "desc_uz": "Yengsiz.",
+   "desc_ru": "Без рукавов.",
    "price": 450000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L"
    ],
    "colors": [
     {
@@ -1225,8 +1295,12 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#202c49|One size": 5,
-    "#624032|One size": 5
+    "#202c49|S": 3,
+    "#202c49|M": 4,
+    "#202c49|L": 1,
+    "#624032|S": 6,
+    "#624032|M": 2,
+    "#624032|L": 0
    },
    "in_stock": true,
    "visible": true,
@@ -1290,21 +1364,21 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#823947|S": 5,
+    "#823947|S": 0,
     "#823947|M": 8,
-    "#823947|L": 8,
-    "#823947|XL": 8,
-    "#823947|XXL": 8,
-    "#624032|S": 8,
-    "#624032|M": 3,
-    "#624032|L": 2,
-    "#624032|XL": 8,
+    "#823947|L": 2,
+    "#823947|XL": 5,
+    "#823947|XXL": 1,
+    "#624032|S": 7,
+    "#624032|M": 0,
+    "#624032|L": 3,
+    "#624032|XL": 4,
     "#624032|XXL": 1,
-    "#19191c|S": 8,
+    "#19191c|S": 6,
     "#19191c|M": 2,
-    "#19191c|L": 1,
+    "#19191c|L": 0,
     "#19191c|XL": 8,
-    "#19191c|XXL": 7
+    "#19191c|XXL": 2
    },
    "in_stock": true,
    "visible": true,
@@ -1350,10 +1424,10 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#e5c14c|S": 4,
-    "#e5c14c|M": 8,
-    "#e5c14c|L": 8,
-    "#e5c14c|XL": 8
+    "#e5c14c|S": 7,
+    "#e5c14c|M": 0,
+    "#e5c14c|L": 3,
+    "#e5c14c|XL": 4
    },
    "in_stock": true,
    "visible": true,
@@ -1395,8 +1469,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#f6f5ed|S-M": 8,
-    "#f6f5ed|L-XL": 7,
+    "#f6f5ed|S-M": 6,
+    "#f6f5ed|L-XL": 2,
     "#f6f5ed|XXL": 0
    },
    "in_stock": true,
@@ -1439,9 +1513,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#19191c|XS": 8,
-    "#19191c|S-M": 5,
-    "#19191c|L-XL": 1
+    "#19191c|XS": 0,
+    "#19191c|S-M": 0,
+    "#19191c|L-XL": 0
    },
    "in_stock": true,
    "visible": true,
@@ -1459,7 +1533,9 @@ const D = {
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L"
    ],
    "colors": [
     {
@@ -1481,7 +1557,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#83838a|One size": 5
+    "#83838a|S": 4,
+    "#83838a|M": 1,
+    "#83838a|L": 6
    },
    "in_stock": true,
    "visible": true,
@@ -1499,7 +1577,9 @@ const D = {
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L"
    ],
    "colors": [
     {
@@ -1521,7 +1601,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#efe6d8|One size": 5
+    "#efe6d8|S": 8,
+    "#efe6d8|M": 2,
+    "#efe6d8|L": 5
    },
    "in_stock": true,
    "visible": true,
@@ -1539,7 +1621,9 @@ const D = {
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L"
    ],
    "colors": [
     {
@@ -1561,7 +1645,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#432a22|One size": 5
+    "#432a22|S": 0,
+    "#432a22|M": 3,
+    "#432a22|L": 4
    },
    "in_stock": true,
    "visible": true,
@@ -1603,9 +1689,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#efe6d8|S-M": 1,
-    "#efe6d8|L": 2,
-    "#efe6d8|XL": 4
+    "#efe6d8|S-M": 2,
+    "#efe6d8|L": 0,
+    "#efe6d8|XL": 8
    },
    "in_stock": true,
    "visible": true,
@@ -1647,9 +1733,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#d3b699|S-M": 6,
-    "#d3b699|L-XL": 8,
-    "#d3b699|2XL-3XL": 8
+    "#d3b699|S-M": 1,
+    "#d3b699|L-XL": 7,
+    "#d3b699|2XL-3XL": 0
    },
    "in_stock": true,
    "visible": true,
@@ -1692,8 +1778,8 @@ const D = {
    "track_stock": true,
    "stock": {
     "#a08274|S-M": 1,
-    "#a08274|L-XL": 2,
-    "#a08274|2XL-3XL": 0
+    "#a08274|L-XL": 6,
+    "#a08274|2XL-3XL": 2
    },
    "in_stock": true,
    "visible": true,
@@ -1705,13 +1791,16 @@ const D = {
    "category_id": 5,
    "name_uz": "Katakli keng ko‘ylak",
    "name_ru": "Свободная рубашка в клетку",
-   "desc_uz": "Bitta o‘lcham: S dan XL gacha.",
-   "desc_ru": "Один размер: от S до XL.",
+   "desc_uz": "Keng bichim.",
+   "desc_ru": "Свободный крой.",
    "price": 380000,
    "old_price": null,
    "sale_until": null,
    "sizes": [
-    "One size"
+    "S",
+    "M",
+    "L",
+    "XL"
    ],
    "colors": [
     {
@@ -1730,10 +1819,13 @@ const D = {
     "%BASE%photos/17703_0.jpg"
    ],
    "is_new": false,
-   "fit": "",
+   "fit": "large",
    "track_stock": true,
    "stock": {
-    "#823947|One size": 5
+    "#823947|S": 2,
+    "#823947|M": 5,
+    "#823947|L": 1,
+    "#823947|XL": 7
    },
    "in_stock": true,
    "visible": true,
@@ -1780,8 +1872,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#304870|S": 8,
-    "#304870|M": 2
+    "#304870|S": 3,
+    "#304870|M": 4
    },
    "in_stock": true,
    "visible": true,
@@ -1828,11 +1920,11 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#f6f5ed|S": 1,
-    "#f6f5ed|M": 6,
-    "#f6f5ed|L": 5,
-    "#f6f5ed|XL": 8,
-    "#f6f5ed|XXL": 0
+    "#f6f5ed|S": 0,
+    "#f6f5ed|M": 8,
+    "#f6f5ed|L": 2,
+    "#f6f5ed|XL": 5,
+    "#f6f5ed|XXL": 1
    },
    "in_stock": true,
    "visible": true,
@@ -1873,8 +1965,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#efe6d8|M": 0,
-    "#efe6d8|L": 8
+    "#efe6d8|M": 7,
+    "#efe6d8|L": 0
    },
    "in_stock": true,
    "visible": true,
@@ -1917,8 +2009,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#f6f5ed|S": 7,
-    "#f6f5ed|M": 1,
+    "#f6f5ed|S": 6,
+    "#f6f5ed|M": 2,
     "#f6f5ed|L": 0,
     "#f6f5ed|XL": 8
    },
@@ -1962,9 +2054,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#efe6d8|S": 8,
-    "#efe6d8|M": 4,
-    "#efe6d8|L": 3
+    "#efe6d8|S": 5,
+    "#efe6d8|M": 1,
+    "#efe6d8|L": 7
    },
    "in_stock": true,
    "visible": true,
@@ -2005,14 +2097,14 @@ const D = {
     "%BASE%photos/17822_1.jpg"
    ],
    "is_new": false,
-   "fit": "",
+   "fit": "small",
    "track_stock": true,
    "stock": {
-    "#19191c|S": 5,
-    "#19191c|M": 8,
-    "#19191c|L": 8,
-    "#19191c|XL": 8,
-    "#19191c|XXL": 2
+    "#19191c|S": 4,
+    "#19191c|M": 1,
+    "#19191c|L": 6,
+    "#19191c|XL": 2,
+    "#19191c|XXL": 0
    },
    "in_stock": true,
    "visible": true,
@@ -2055,10 +2147,10 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#304870|S": 5,
-    "#304870|M": 8,
-    "#304870|L": 8,
-    "#304870|XL": 5
+    "#304870|S": 8,
+    "#304870|M": 2,
+    "#304870|L": 5,
+    "#304870|XL": 1
    },
    "in_stock": true,
    "visible": true,
@@ -2101,10 +2193,10 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#432a22|S": 3,
-    "#432a22|M": 8,
-    "#432a22|L": 7,
-    "#432a22|XL": 0
+    "#432a22|S": 0,
+    "#432a22|M": 3,
+    "#432a22|L": 4,
+    "#432a22|XL": 1
    },
    "in_stock": true,
    "visible": true,
@@ -2150,10 +2242,10 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#624032|S": 3,
-    "#624032|M": 8,
-    "#624032|L": 7,
-    "#624032|XL": 8
+    "#624032|S": 2,
+    "#624032|M": 0,
+    "#624032|L": 8,
+    "#624032|XL": 2
    },
    "in_stock": true,
    "visible": true,
@@ -2195,9 +2287,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#19191c|S-M": 5,
-    "#19191c|L-XL": 1,
-    "#19191c|XXL-XXXL": 2
+    "#19191c|S-M": 1,
+    "#19191c|L-XL": 7,
+    "#19191c|XXL-XXXL": 0
    },
    "in_stock": true,
    "visible": true,
@@ -2238,8 +2330,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#a08274|S": 4,
-    "#a08274|M": 8
+    "#a08274|S": 1,
+    "#a08274|M": 6
    },
    "in_stock": true,
    "visible": true,
@@ -2297,8 +2389,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#19191c|": 7,
-    "#d3b699|": 8,
+    "#19191c|": 6,
+    "#d3b699|": 2,
     "#83838a|": 9
    },
    "in_stock": true,
@@ -2367,10 +2459,10 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#267450|": 8,
-    "#624032|": 7,
-    "#b9bcc2|": 6,
-    "#c9774f|": 9
+    "#267450|": 2,
+    "#624032|": 9,
+    "#b9bcc2|": 1,
+    "#c9774f|": 6
    },
    "in_stock": true,
    "visible": true,
@@ -2428,9 +2520,9 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#c9774f|": 6,
-    "#e8dcdc|": 6,
-    "#c9a45c|": 7
+    "#c9774f|": 9,
+    "#e8dcdc|": 1,
+    "#c9a45c|": 6
    },
    "in_stock": true,
    "visible": true,
@@ -2468,7 +2560,7 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#c9a45c|": 8
+    "#c9a45c|": 1
    },
    "in_stock": true,
    "visible": true,
@@ -2516,8 +2608,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#efe6d8|": 8,
-    "#19191c|": 8
+    "#efe6d8|": 6,
+    "#19191c|": 2
    },
    "in_stock": true,
    "visible": true,
@@ -2555,7 +2647,7 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#19191c|": 7
+    "#19191c|": 2
    },
    "in_stock": true,
    "visible": true,
@@ -2593,7 +2685,7 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#efe6d8|": 10
+    "#efe6d8|": 9
    },
    "in_stock": true,
    "visible": true,
@@ -2641,8 +2733,8 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "#823947|": 10,
-    "#c43833|": 8
+    "#823947|": 14,
+    "#c43833|": 2
    },
    "in_stock": true,
    "visible": true,
@@ -2669,7 +2761,7 @@ const D = {
    "fit": "",
    "track_stock": true,
    "stock": {
-    "|": 7
+    "|": 6
    },
    "in_stock": true,
    "visible": true,

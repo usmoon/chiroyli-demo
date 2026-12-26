@@ -209,7 +209,8 @@ const uz = {
   // stock, checkout, orders (v2)
   inStockN: (n) => `Mavjud · ${n} dona`,
   leftN: (n) => `${n} dona qoldi`,
-  sizesInStock: 'Mavjud o‘lchamlar ko‘rsatilgan',
+  pcs: (n) => (n ? `${n} dona` : 'tugagan'),
+  sizesInStock: 'O‘lcham ostida nechta qolgani yozilgan',
   onlyLeft: (n) => (n ? `Faqat ${n} dona qoldi` : 'Tugab qoldi'),
   keepN: (n) => `${n} ta qoldirish`,
   maxQty: 'Boshqa qolmagan',
@@ -1045,7 +1046,8 @@ const ru = {
   // stock, checkout, orders (v2)
   inStockN: (n) => `В наличии · ${n} шт.`,
   leftN: (n) => `Осталось ${n} шт.`,
-  sizesInStock: 'Показаны размеры в наличии',
+  pcs: (n) => (n ? `${n} шт.` : 'нет'),
+  sizesInStock: 'Под размером написано, сколько осталось',
   onlyLeft: (n) => (n ? `Осталось только ${n} шт.` : 'Закончился'),
   keepN: (n) => `Оставить ${n}`,
   maxQty: 'Больше нет в наличии',

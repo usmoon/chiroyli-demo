@@ -5,6 +5,7 @@ import {
   payWaits, payTimes, editOrder, orderChanges, salePrice, regularPrice, cleanDay, planPosts, cleanAudience, IDLE_DAYS,
 } from './shared.js';
 import { GOODS } from './demo-data.js';
+import { fillSample } from './sample.js';
 
 const CHART_TOPS = 'O‘lcham / Размер | Ko‘krak, sm / Грудь, см | Bel, sm / Талия, см | Bo‘y, sm / Рост, см\nXS | 82–86 | 66–70 | 160–168\nS | 86–90 | 70–74 | 165–172\nM | 90–96 | 74–80 | 170–178\nL | 96–102 | 80–86 | 175–183\nXL | 102–108 | 86–92 | 180–188\nXXL | 108–114 | 92–98 | 185–193';
 const CHART_PANTS = 'O‘lcham / Размер | Bel, sm / Талия, см | Son, sm / Бёдра, см\n28 | 71–74 | 88–91\n30 | 76–79 | 93–96\n32 | 81–84 | 98–101\n34 | 86–89 | 103–106\n36 | 91–94 | 108–111';
@@ -239,7 +240,7 @@ const DEMO_LOOKS = [
 ];
 
 // ---------- localStorage "database" ----------
-const KEY = 'chiroyli_store_demo_db_v2';
+const KEY = 'chiroyli_store_demo_db_v3';
 let db;
 function load() {
   if (db) return db;
@@ -249,6 +250,9 @@ function load() {
     if (typeof document !== 'undefined') {
       const own = GOODS(new URL('.', document.baseURI).href), { card_number, card_owner } = db.settings;
       Object.assign(db, own, { settings: { ...db.settings, ...own.settings, card_number, card_owner } });
+      db.posts = []; db.sales = []; Object.assign(db.seq, { post: 0, sale: 0 });
+      fillSample(db, placeOrder);
+      persist();
     }
   }
   if (!db.v3) {

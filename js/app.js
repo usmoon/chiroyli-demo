@@ -849,6 +849,7 @@ function railsHTML(p) {
   return inLooks + rail('boughtWith', together) + rail('similar', similar) + rail('seen', seenNow(p.id));
 }
 
+const goneSize = (z) => `<button class="size gone" data-act="wait-open" aria-label="${esc(z)}, ${t('out')}">${esc(z)}<small>${t('pcs', 0)}</small></button>`;
 function sheetHTML(p, descOpen, chartOpen) {
   const sel = S.sel;
   const photos = photosFor(p, sel.color);
@@ -914,7 +915,7 @@ function sheetHTML(p, descOpen, chartOpen) {
     ${p.sizes?.length && ok ? `
       <div class="legend">${t('size')}</div>
       ${fit ? `<div class="fit">${icon.ruler}<span>${esc(fit)}</span></div>` : ''}
-      <div class="sizes">${sizes.map((z) => `<button class="size${z === sel.size ? ' on' : ''}" data-act="size" data-v="${esc(z)}" aria-pressed="${z === sel.size}">${esc(z)}</button>`).join('')}</div>
+      <div class="sizes">${(sel.waitOpen ? sizes : p.sizes.filter((z) => sizes.includes(z) || outSizes.includes(z))).map((z) => (outSizes.includes(z) ? goneSize(z) : `<button class="size${z === sel.size ? ' on' : ''}" data-act="size" data-v="${esc(z)}" aria-pressed="${z === sel.size}">${esc(z)}${p.track_stock ? `<small>${t('pcs', variantQty(p, sel.color, z))}</small>` : ''}</button>`)).join('')}</div>
       ${outSizes.length ? (sel.waitOpen
         ? `<div class="legend">${t('waitPick')}</div>${waitChips(p, outSizes)}`
         : `<button class="link-btn wait-link" data-act="wait-open">${t('noSize')}</button>`) : ''}` : ''}

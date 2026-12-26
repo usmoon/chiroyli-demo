@@ -864,3 +864,7 @@ label:focus-within:has(> .file-in:focus-visible) { outline: 2px solid var(--acc)
 .page-title, .sheet h2, .hero small { color: var(--acc); }
 
 .sample-strip { margin: 0; padding: 8px 14px; background: #8f2a1f; color: #ffffff; font-size: 12.5px; line-height: 1.35; text-align: center; }
+.sizes .size:has(small) { height: 52px; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; line-height: 1.1; }
+.size small { font-size: 11px; font-weight: 500; color: var(--hint); }
+.size.on small { color: inherit; }
+.size.gone { color: var(--hint); background: var(--pale); border-style: dashed; }
